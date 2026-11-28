@@ -1,0 +1,24 @@
+/* HOBBIES */
+.hobby-entry {
+    display: flex;
+    gap: 25px;
+    padding: 30px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.hobby-number {
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 3px;
+    min-width: 35px;
+}
+
+.hobby-entry h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.hobby-entry p {
+    color: var(--muted);
+    font-size: 14px;
+}

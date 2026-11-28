@@ -1,1 +1,368 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+:root {
+    --cream: #f5f1eb;
+    --paper: #ebe5dc;
+    --ink: #24211f;
+    --muted: #77716b;
+    --accent: #76535b;
+    --line: #d8d0c6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid var(--line);
+    background: var(--cream);
+}
+
+.brand {
+    color: var(--ink);
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.brand span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 80px;
+    padding: 100px 10%;
+}
+
+.overline {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(60px, 8vw, 110px);
+    line-height: 0.95;
+    font-weight: 400;
+    letter-spacing: -4px;
+}
+
+.hero h1 em {
+    color: var(--accent);
+}
+
+.hero-subtitle {
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+.hero-subtitle span {
+    display: block;
+    color: var(--muted);
+    font-weight: 400;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 500px;
+    margin-top: 25px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.primary-button {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 13px 22px;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: var(--accent);
+}
+
+.text-button {
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 450px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.image-caption {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.ticker {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px 5%;
+    background: var(--accent);
+    color: var(--cream);
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.section {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 80px;
+    padding: 100px 10%;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+    position: relative;
+}
+
+.section-number {
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    line-height: 1.1;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.section-heading h2 em {
+    color: var(--accent);
+}
+
+.section-body {
+    max-width: 700px;
+}
+
+.large-text {
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.section-body > p {
+    color: var(--muted);
+}
+
+.entry {
+    padding: 30px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.entry:first-child {
+    padding-top: 0;
+}
+
+.entry-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.entry h3,
+.project-entry h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.entry-date {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.entry-subtitle {
+    color: var(--accent);
+    margin-top: 8px;
+}
+
+.entry ul {
+    margin-top: 15px;
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.project-entry {
+    padding: 35px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.project-index {
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 2px;
+}
+
+.project-entry h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.project-entry p {
+    margin-top: 15px;
+    color: var(--muted);
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tag-list span {
+    padding: 8px 15px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+.skill-category {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.skill-category:first-child {
+    margin-top: 0;
+}
+
+.section-body ul {
+    color: var(--muted);
+    padding-left: 20px;
+}
+
+footer {
+    padding: 50px 10%;
+    background: var(--ink);
+    color: var(--cream);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    color: #b5aca5;
+}
+
+footer .brand {
+    color: var(--cream);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-image img {
+        height: auto;
+    }
+
+    .ticker {
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 10px;
+    }
+
+    .section {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+        gap: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .entry-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
